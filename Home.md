@@ -2,7 +2,7 @@ Welcome to the whereIsDarwin wiki!
 
 To create this project I need very different works:
 
-1. Classify Darwin (my cat!) from images.
+1. Create the dataset to classify Darwin (my cat).
 2. Create a Machine Learning code to classify Darwin.
 3. Create a AIML script to have a conversation about where is Darwin (bedroom, kitchen, not found him, etc...)
 4. Create a HTTPS REST server to integrate with Facebook Messenger.
